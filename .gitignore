@@ -1,0 +1,23 @@
+# dépendances
+node_modules
+.pnp
+.pnp.js
+
+# Next.js
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# secrets : ne jamais publier
+.env
+.env.local
+.env.*.local
+
+# Vercel
+.vercel
+
+# divers
+.DS_Store
+npm-debug.log*
+coverage
